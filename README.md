@@ -1,25 +1,7 @@
-<div align="center">
+<p align="center"><img src="header.svg" alt="Liz Osborn, Human Centered Systems" width="100%"></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:5cabd6&height=140&section=header" alt="header" />
-
-## Liz Osborn
-
-**Human Centered Systems**
-
-<sub>Cal Poly Pomona</sub>
-
-<br>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-1e1e2e?style=for-the-badge&logo=githubpages&logoColor=white)](https://lizo-roadtown.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elizosborn)
-[![Email](https://img.shields.io/badge/Say%20hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eosborn@cpp.edu)
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5cabd6,100:0077B5&height=80&section=footer" alt="footer" />
-
-</div>
+<p align="center">
+<a href="https://lizosborn.com">Portfolio</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/elizosborn">LinkedIn</a> &nbsp;·&nbsp;
+<a href="mailto:eosborn@cpp.edu">Say hi</a>
+</p>
